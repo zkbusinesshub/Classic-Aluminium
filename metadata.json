@@ -1,0 +1,6 @@
+{
+  "name": "Classic Aluminium Fabrication Work",
+  "description": "Premium aluminium and glass fabrication business website with custom quotation generation, site visit scheduling, and admin dashboards.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
